@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 80px;
+    max-width: 1200;
+    margin: 0 auto;
+
+    margin: 15px 80px;
+}
+
+.btn {
+    padding: 10px 20px;
+    color: white;
+    background-color: #1b8cdc;
+    border: none;
+    border-radius: 20px;
+
+}
+
+.btn:hover {
+    background-color: aqua;
+    
+}
+
+p {
+    margin-bottom: 30px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-style: center;
+}
+
+h2 {
+    color: #5c84a7
+}
+
+.menu ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    list-style: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 50px 80px;
+    max-width: 100%;
+    background-color: #fefdff;
+}
+
+.hero h1 {
+    font-size: 60px;
+    color: #314569;
+    text-shadow: 2px 2px #007cd4 ;
+    
+}
+
+.hero-img img {
+    width: 600px;
+}
+
+.services {
+    gap: 20px;
+    display: flex;
+
+}
+
+.card {
+
+    background: #f3f7fb;
+    padding: 30px;
+    border-radius: 10px;
+    flex: 1;
+    
+}
+
+.card p {
+    color: #666;
+    font-size: 14px;
+}
+
+.card img {
+    width: 55px;
+}
+.benifits{
+    display: flex;
+    gap: 20px;
+}
+.heritage{
+    display: flex;
+    gap: 40px;
+    margin: 40px 80px;
+}
+.service-box, .ben10{
+    flex: 1;
+}
+.benifits, .services{
+    display: flex;
+    gap: 20px;
+    margin-top:20px ;
+}
