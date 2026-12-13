@@ -52,7 +52,9 @@ h2 {
     font-size: 14px;
     font-weight: 600;
 }
-
+.menu ul a {
+    text-decoration: none;
+}
 .banner {
     display: flex;
     justify-content: space-between;
@@ -113,4 +115,36 @@ h2 {
     display: flex;
     gap: 20px;
     margin-top:20px ;
+}
+.hm{
+    margin: 40px 80px;
+}
+.modi{
+    display: flex;
+    align-items: center;
+}
+.popo{
+    display: flex;
+   
+}
+.netas{
+    display: flex;
+    max-width: 500px;
+    gap: 20px;
+    
+  
+}
+.igg{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    border-bottom:1px solid gray;
+    gap: 20px;
+}
+.hmm{
+    border: 1px solid gray;
+    border-radius: 20px;
+    padding: 20px 20px;
+  gap: 20px;
+  background-color: #f3f7fb;
 }
